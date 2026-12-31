@@ -2,6 +2,10 @@
 
 **Full Stack Software Engineer** · Java / Spring Boot · TypeScript / Angular / React · 8+ years
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=flat-square)](https://dante-le.io.vn/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/dante-le)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square)](https://www.facebook.com/lengocquoc.it.95)
+
 I build web platforms end to end: APIs, databases, frontends, and the pipeline that ships them. Today I work on an online hotel booking platform. After hours I build tools that let AI agents do real engineering work, with a human approving what matters.
 
 ## 🔭 What I'm working on
@@ -39,7 +43,5 @@ I build web platforms end to end: APIs, databases, frontends, and the pipeline t
 ## ⚽ Off the keyboard
 
 Football, and making my teammates laugh (or at least trying to).
-
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square)](https://www.facebook.com/lengocquoc.se)
 
 > *"Code hard, play hard, and never forget to have fun along the way!"*
