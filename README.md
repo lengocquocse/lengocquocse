@@ -1,33 +1,45 @@
-# 👨‍💻 Lê Ngọc Quốc
+# Hi, I'm Lê Ngọc Quốc (Dante) 👋
 
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://fb/lengocquoc.se)
+**Full Stack Software Engineer** · Java / Spring Boot · TypeScript / Angular / React · 8+ years
 
----
+I build web platforms end to end: APIs, databases, frontends, and the pipeline that ships them. Today I work on an online hotel booking platform. After hours I build tools that let AI agents do real engineering work, with a human approving what matters.
 
-## 😄 About Me
+## 🔭 What I'm working on
 
-Hey there! I'm Quốc—a sporty, friendly, and sometimes *humorous* developer who loves sinking his teeth into code and a good football match alike! ⚽️ When I'm not typing away at my keyboard, you'll probably find me making my teammates laugh (or at least trying to).
+- **Hotel booking platform (B2B and B2C)**: search, booking and payment APIs in Spring Boot, supplier integrations, Redis caching, and the customer-facing web apps
+- **AI coding assistant with a delivery pipeline** (private): runs many Claude Code sessions side by side, one per ticket
+  - A step-by-step workflow from planning to code review, testing and release
+  - **Autopilot** keeps sessions moving and stops for my approval before anything important
+  - Controlled from a web board and Telegram; built with Python, FastAPI, the Claude Agent SDK, SQLite and n8n
 
-## 🚀 Top Skills
+## 🧰 Tech stack
 
-- **C# (ASP .NET / Core)**
-- **Java (Core / Spring Boot)**
-- **Python**
-- **IDE:** VS Code, IntelliJ IDEA
-- **Source Control:** GitHub, GitLab, Bitbucket
+| | |
+|---|---|
+| **Languages** | Java, TypeScript, C#, Python |
+| **Backend** | Spring Boot, JPA / Hibernate, ASP.NET, FastAPI, REST APIs |
+| **Frontend** | Angular, React, Vue.js |
+| **Data** | PostgreSQL, MySQL, SQL Server, Oracle, Redis |
+| **Tools** | Docker, Git, CI/CD, n8n, Claude Agent SDK |
 
-## 🌟 Favorite Projects
+## 💼 Experience
 
-I'm always working on something new and exciting! If you want to check out my favorite repositories or need recommendations, just ask—I'm always happy to share cool stuff.
+| When | Where | What |
+|---|---|---|
+| Sep 2025 – now | Online travel company | Full stack developer: B2B and B2C hotel booking |
+| Apr 2018 – Aug 2025 | FPT Software | Software engineer: insurance, workflow management and convenience store systems, in teams of 20 to 200 |
+| Sep 2016 – Apr 2018 | CT Group | Software engineer: ERP for a real estate company |
 
-## 🔗 Social Links
+🎓 Software Engineering, HUTECH University
 
-- Facebook: [fb/lengocquoc.se](https://fb/lengocquoc.se)
+## 📌 Public code
 
-## 🧑‍🎨 Avatar
+- [**live-chat**](https://github.com/lengocquocse/live-chat): run shell commands over HTTP with live streaming output, API keys, rate limiting and history (TypeScript, Express)
 
-![Avatar](https://api.dicebear.com/8.x/bottts/svg?seed=quoc&backgroundColor=lightBlue)
+## ⚽ Off the keyboard
 
----
+Football, and making my teammates laugh (or at least trying to).
+
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square)](https://www.facebook.com/lengocquoc.se)
 
 > *"Code hard, play hard, and never forget to have fun along the way!"*
